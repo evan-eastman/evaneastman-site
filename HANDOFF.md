@@ -1,54 +1,44 @@
 # Handoff — evaneastman-site
 
-In short: The November 2026 CV and the corresponding website updates are
-live. The public download matches Evan's supplied PDF, and all eight main
-pages match the verified local build.
+In short: The December 2026 CV is live. Research now lists the forthcoming
+*Contemporary Accounting Research* article, and Service lists the new SRIA
+office. The public PDF matches Evan's original and opens inside the page in Chrome.
 
-Last updated: 2026-11-08.
+Last updated: 2026-12-27.
 
 ## Status
 
-**November CV refresh (2026-11-08):** `files/cv.pdf` is Evan's November
-2026 export (19 pages). `cv.qmd` displays its date and labels the embedded
-document for accessibility. Full-CV comparison found these website changes:
+**December CV refresh (2026-12-27).** The CV page and the embedded
+document label both say December 2026. The public link stays the same.
 
-- `index.qmd`: research-director appointment now names the Florida Surplus
-  Lines Center for Insurance Excellence. Added Interim Doctoral Coordinator
-  for Risk Management and Insurance. Current center names also appear in
-  the symposium announcement and `presentations.qmd`. The profile button
-  also uses the full center name, following Evan's same-day request.
-- `research.qmd`: moved "Errors in Claim-Level Reserving" into Papers
-  Under Review. The 14 publications, eight under-review papers, and 12
-  working papers match the CV's titles and ordering. Existing links remain.
-- `awards.qmd`: added the 2026 American Real Estate Society Manuscript
-  Prizes for Real Estate Finance and Sustainable Real Estate.
-- `service.qmd`: added Real Estate Economics reviewing and the 2026
-  Interim Doctoral Coordinator role.
-- `presentations.qmd`: added November SRIA and December CEAR/MRIC
-  presentations plus the December discussant assignment. September and
-  October talks no longer say scheduled. November/December remain scheduled,
-  as in the CV. Removed future-tense October 15 notification wording from
-  both symposium descriptions; the official page has no 2027 program yet.
+- **Research.** “Regulatory Capital and Deferred Tax Assets” now leads
+  Publications as forthcoming in *Contemporary Accounting Research*.
+  Both *North American Actuarial Journal* entries now include the 2026
+  issue and pages. “Climate Risk and the Cost of Commercial Property
+  Insurance” is second under review. “Errors in Claim-Level Reserving”
+  leads Working Papers.
+- **Service.** Added Second Vice President of the Southern Risk and
+  Insurance Association (2026–2027). The earlier offices remain listed.
+- **Presentations.** Removed the scheduled labels from the November SRIA
+  meeting and the December CEAR/MRIC presentation and discussion.
 
-The earlier editorial choices still apply: no Works in Progress section
-and no CAR conditional-acceptance announcement on the research page. The
-public page continues its existing format without journal/round labels;
-the complete November review statuses remain in the downloadable CV.
+Keep the three research sections. Detailed review decisions and Works
+in Progress remain in the CV. The earlier decision to omit a conditional
+acceptance announcement does not apply to the now-accepted publication.
 
-**Verification:** Full Quarto render succeeded. Research titles and order
-match the PDF. All internal page/asset targets resolve. The output PDF is
-identical to the source. All eight main public HTML pages and the public
-PDF matched the local output after deployment. GitHub Pages reported built.
-Browser checks confirmed the new CV page label and the live awards. The
-in-app browser's PDF frame stayed blank during its initial load; the PDF
-itself was separately parsed, its first page rendered and inspected, and
-the live PDF response verified. The raw RTS workbook was not published.
+**Verification.** The 15 publications, six papers under review, and 13
+working papers match the CV in title, order, and coauthors. Publication
+citations match, and each paper retains its original links. All internal
+links resolve. All eight main pages, site search, and the public PDF
+match the checked output. The in-app viewer was blank. Chrome displayed
+the December first page and the 19-page count inside the live CV page.
+The raw RTS workbook remains outside the published site.
 
 **Site**: live at https://evaneastman.com with valid HTTPS. CNAME file
 committed on `main`; Quarto copies it into `_site/` on each render so
 it lands in the `gh-pages` branch on publish. GitHub Pages auto-detects
 the domain and re-issues the Let's Encrypt cert as needed. Live HTTPS
-requests passed certificate validation on 2026-11-08.
+requests passed certificate validation on 2026-12-27.
 
 **Analytics**: Cloudflare Web Analytics wired in via `_quarto.yml`
 `include-in-header`. Token is bound to `evaneastman.com` in the

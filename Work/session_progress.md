@@ -489,3 +489,40 @@ reusable research asset. No portfolio files were modified.
 2027 program is available. Repeat the full-CV comparison at the next vita
 refresh. The ARIA presidential-address Resources idea remains a separate decision.
 **Blocked:** None.
+
+## Session: 2026-12-27 12:43
+
+In short: The December CV and the updates to Research, Service, and
+Presentations are live. The public download matches Evan's original.
+Chrome displays the CV inside the page.
+
+**Project:** evaneastman-site
+**Objective:** Compare the December CV with November and update the website.
+**Completed:**
+- Compared all 19 pages. Updated the CV date and accessible viewer label.
+- Moved the forthcoming *Contemporary Accounting Research* article to
+  Publications. Added final issue and page details for the two
+  *North American Actuarial Journal* papers.
+- Reordered the papers under review. Moved the claim-level reserving
+  paper to Working Papers. Kept review decisions and Works in Progress
+  in the CV, consistent with the existing format.
+- Added the 2026–2027 SRIA Second Vice President role. Removed the scheduled
+  labels for the Nashville and Munich presentations and the Munich discussion.
+- Published the checked site. Saved the changes to the project's history
+  and backed them up to GitHub.
+**Output:**
+- Source: `b7c1eb7b0b70ffd16ccfdec330fae2702e30365d`
+- GitHub Pages: `690156ad0f5af9a9861f5ea7d60c1b24caa7d9fc` (built)
+- `files/cv.pdf`, `cv.qmd`, `research.qmd`, `service.qmd`, `presentations.qmd`
+- `HANDOFF.md`, `Work/session_progress.md` (separate record)
+**Checks:** Titles, coauthors, and order match for 15 publications, six
+papers under review, and 13 working papers. Publication citations match.
+Paper links stayed with their entries. The full site rendered cleanly.
+Internal links resolve. All eight public pages, search, the sitemap, and
+the PDF match the published files. The local preview settings and the
+RTS workbook remain untouched and outside the published changes.
+**Limitation:** The in-app PDF viewer was blank. Chrome displayed the
+December first page and 19-page count. The public PDF also opened independently.
+**Next:** Compare the full CV again at the next refresh. Update the symposium
+notices separately when the program is available.
+**Blocked:** None.
