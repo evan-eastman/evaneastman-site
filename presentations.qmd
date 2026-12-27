@@ -29,9 +29,9 @@ The fifth annual symposium meets January 21–23, 2027 at the Tampa Hilton Downt
 
 ## Conference Presentations
 
-- **December 2026** · CEAR/MRIC Behavioral Insurance Workshop; Munich, Germany *(scheduled)*
+- **December 2026** · CEAR/MRIC Behavioral Insurance Workshop; Munich, Germany
     - *Homeowners Insurance and Housing Prices* (with Kyeonghee Kim and Tingyu Zhou)
-- **November 2026** · Southern Risk and Insurance Association Annual Meeting; Nashville, Tennessee *(scheduled)*
+- **November 2026** · Southern Risk and Insurance Association Annual Meeting; Nashville, Tennessee
     - *Negative Incurred Losses and Tort Reform in Medical Malpractice Insurance* (with J. Bradley Karl)
     - *Managerial Style and Accounting Discretion: Evidence from the Property-Casualty Insurance Industry*
 - **October 2026** · Financial Management Association Annual Meeting; Tampa, Florida
@@ -241,7 +241,7 @@ The fifth annual symposium meets January 21–23, 2027 at the Tampa Hilton Downt
 
 ## Discussant Talks
 
-- **December 2026** · CEAR/MRIC Behavioral Insurance Workshop; Munich, Germany *(scheduled)* — *Public Paid Leave and Private Benefits: Evidence on Crowd-Out and Welfare* (Johanna Catherine Maclean, Stefan Pichler, and Nicolas R. Ziebarth).
+- **December 2026** · CEAR/MRIC Behavioral Insurance Workshop; Munich, Germany — *Public Paid Leave and Private Benefits: Evidence on Crowd-Out and Welfare* (Johanna Catherine Maclean, Stefan Pichler, and Nicolas R. Ziebarth).
 - **August 2026** · American Risk and Insurance Association Annual Meeting; Orlando, Florida — *The Rise in Insurance Costs for Commercial Properties: Causes, Effects on Rents, and the Role of Owners* (Minjoo Kim, Prateek Mahajan, and Zirui Wang).
 - **August 2025** · World Risk and Insurance Economics Congress; Calgary, Canada — *Unrealized Losses Recognition and Interest Rate Risk Hedging for Insurance Firms* (Selim Mankai).
 - **August 2024** · American Risk and Insurance Association Annual Meeting; Denver, Colorado — *Claims Adjudication, Insurance Distribution Channel, and Customer Satisfaction* (Mark J. Browne, Kerry McCabe, David M. Pooser, and Andreas Richter).

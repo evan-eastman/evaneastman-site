@@ -10,16 +10,23 @@ My research focuses on empirical insurance economics, with emphasis on financial
 ## Publications
 
 ::: {.pub-entry}
+**Regulatory Capital and Deferred Tax Assets**<br>
+With Anne C. Ehinger and Cathryn M. Meegan.<br>
+Forthcoming, *Contemporary Accounting Research*.<br>
+[[{{< iconify academicons ssrn >}} SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3461346)]
+:::
+
+::: {.pub-entry}
 **Healthy Competition? Health Insurer Mergers Pre- and Post-ACA**<br>
 With Joshua D. Frederick and Charles C. Yang.<br>
-Forthcoming, *North American Actuarial Journal*.<br>
+*North American Actuarial Journal*, 2026, 30(4): 815–843.<br>
 [[{{< iconify academicons doi >}} Published](https://doi.org/10.1080/10920277.2026.2664596)]
 :::
 
 ::: {.pub-entry}
 **Actuarial Implications of Changes in Financial Reporting on Insurer Investments and Earnings Management**<br>
 With Dan Yang and James M. Carson.<br>
-Forthcoming, *North American Actuarial Journal*.<br>
+*North American Actuarial Journal*, 2026, 30(4): 770–814.<br>
 [[{{< iconify academicons ssrn >}} SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5268327)] [[{{< iconify academicons doi >}} Published](https://doi.org/10.1080/10920277.2026.2639547)]
 :::
 
@@ -110,14 +117,14 @@ With James M. Carson and David L. Eckles.<br>
 ## Papers Under Review
 
 ::: {.pub-entry}
-**Regulatory Capital and Deferred Tax Assets**<br>
-With Anne C. Ehinger and Cathryn M. Meegan.<br>
-[[{{< iconify academicons ssrn >}} SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3461346)]
+**Insurer Investments: Accounting, Regulation, and Empirical Patterns**<br>
+With Dan Yang and James M. Carson.
 :::
 
 ::: {.pub-entry}
-**Insurer Investments: Accounting, Regulation, and Empirical Patterns**<br>
-With Dan Yang and James M. Carson.
+**Climate Risk and the Cost of Commercial Property Insurance**<br>
+With Stephen L. Buschbom, Chongyu Wang, and Tingyu Zhou.<br>
+[[{{< iconify academicons ssrn >}} SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5841862)]
 :::
 
 ::: {.pub-entry}
@@ -143,18 +150,12 @@ With Kyeonghee Kim.<br>
 [[{{< iconify academicons ssrn >}} SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4468543)]
 :::
 
-::: {.pub-entry}
-**Climate Risk and the Cost of Commercial Property Insurance**<br>
-With Stephen L. Buschbom, Chongyu Wang, and Tingyu Zhou.<br>
-[[{{< iconify academicons ssrn >}} SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5841862)]
-:::
+## Working Papers
 
 ::: {.pub-entry}
 **Errors in Claim-Level Reserving: Evidence from Medical Malpractice Claims**<br>
 With Patricia H. Born and Paul C. Schriefer.
 :::
-
-## Working Papers
 
 ::: {.pub-entry}
 **Homeowners Insurance and Housing Prices**<br>
